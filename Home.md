@@ -5,7 +5,7 @@
 ## 📚 Documentación
 
 - [Documentación de implementación de IA](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/AnaAramoni_A07192068_IA.pdf)
-- [Bitácora de pruebas](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/The%20Bytles_Bit%C3%A1cora%20de%20Pruebas%20(2).xlsx)
+- [Bitácora de pruebas](https://github.com/ReneMacias345/TheBytles_Reto/blob/main/Documentation/The%20Bytles_Bit%C3%A1cora%20de%20Pruebas.pdf)
 - [Diseño de pruebas](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/The%20Bytles_Dise%C3%B1o%20de%20Pruebas.pdf)
 - [Manual de usuario](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/The%20Bytles_Manual%20de%20usuario.pdf)
 - [Presentación final](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/The%20Bytles_Presentacion%20Final.pdf)
