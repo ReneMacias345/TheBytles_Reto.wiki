@@ -11,5 +11,5 @@
 - [Presentación final](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/The%20Bytles_Presentacion%20Final.pdf)
 - [Aplicación de la metodología y gestión de proyectos](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/TheBytles_Aplicaci%C3%B3n%20Metodolog%C3%ADa%20y%20Gesti%C3%B3n%20de%20Proyectos.pdf)
 - [Despliegue (Deployment)](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/TheBytles_Deployment%20(1).pdf)
-- [Especificación de diseño](https://raw.githubusercontent.com/ReneMacias345/TheBytles_Reto/main/Documentation/TheBytles_Especificacion_de_diseño.pdf)
+- [Especificación de diseño](https://github.com/ReneMacias345/TheBytles_Reto/raw/main/Documentation/TheBytles_Especificacion_de_diseño.pdf)
 
